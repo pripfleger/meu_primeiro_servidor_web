@@ -1,0 +1,17 @@
+body{
+    display:flex;
+    flex-direction: column;
+    background-color:#efef62;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+h1{
+    color: #022a02;
+}
+
+h3{
+    margin-left: 15vw;
+    color: #1e0768;
+}
